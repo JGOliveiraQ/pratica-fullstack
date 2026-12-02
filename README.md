@@ -44,8 +44,8 @@ Siga as instruções de cada repositório.
 
 ## Observações
 
-- Arquivos de metadados do macOS (`__MACOSX`, `.DS_Store`) foram mantidos apenas como registro histórico do material original.
-- O repositório não contém credenciais ou dados sensíveis.
+- O repositório contém arquivos de metadados do macOS (`__MACOSX`, `.DS_Store`) herdados do material original; eles podem ser removidos sem afetar o conteúdo.
+- Não foram encontradas credenciais nos arquivos versionados.
 
 ---
 
